@@ -10,6 +10,8 @@ ISSUE:
     E/QSEECOMAPI: (  276): Error::Loading image failed with ret = -1
 
 
+
+ril/qmi library should be at the same level of bootloader
     D/CM11-RIL_VDR(  278): ril_vendor.c:217:ril_on_unsolicited_response: RIL Unsolicited Rsp:req=1002,size=0x0
     D/CM11-RIL_VDR(  278): ril_vendor.c:217:ril_on_unsolicited_response: RIL Unsolicited Rsp:req=1019,size=0x0
 
