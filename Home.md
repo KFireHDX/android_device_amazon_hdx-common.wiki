@@ -1,9 +1,15 @@
 Welcome to the android_device_amazon_hdx-common wiki!
 
-ISSUE (mismatch between qseecomd and bootloader):
-"qseecomd"
+ISSUE:
+
+ (mismatch between qseecomd and bootloader): "qseecomd"
 
     D/QSEECOMAPI: (  276): QSEECom_get_handle sb_length = 0x400
     D/QSEECOMAPI: (  276): App is not loaded in QSEE
     E/QSEECOMAPI: (  276): Error::Cannot open the file /firmware/image/keymaste.mdt
     E/QSEECOMAPI: (  276): Error::Loading image failed with ret = -1
+
+
+    D/CM11-RIL_VDR(  278): ril_vendor.c:217:ril_on_unsolicited_response: RIL Unsolicited Rsp:req=1002,size=0x0
+    D/CM11-RIL_VDR(  278): ril_vendor.c:217:ril_on_unsolicited_response: RIL Unsolicited Rsp:req=1019,size=0x0
+
