@@ -8,29 +8,29 @@ ISSUE :
 ISSUE :
 - qseecom: problem loading "widevine.mdt", this break drm protected content (netflix..)
 
-> D/CM11-WVCdm( 5690): Instantiating CDM.
-> I/WVCdm   ( 5690): Level3 Library Nov 20 2013 18:09:31
-> D/DrmWidevineDash( 5690): calling OEMCrypto_Initialize, g_qsee_apps_version = 7
-> D/QSEECOMAPI: ( 5690): QSEECom_get_handle sb_length = 0x19000
-> D/QSEECOMAPI: ( 5690): App is not loaded in QSEE
-> E/QSEECOMAPI: ( 5690): Error::Cannot open the file /vendor/firmware/widevine.mdt
-> E/QSEECOMAPI: ( 5690): Error::Loading image failed with ret = -1
-> D/QSEECOMAPI: ( 5690): QSEECom_get_handle sb_length = 0x19000
-> D/QSEECOMAPI: ( 5690): App is not loaded in QSEE
-> E/QSEECOMAPI: ( 5690): Error::Cannot open the file /system/etc/firmware/widevine.mdt
-> E/QSEECOMAPI: ( 5690): Error::Loading image failed with ret = -1
-> D/QSEECOMAPI: ( 5690): QSEECom_get_handle sb_length = 0x19000
-> D/QSEECOMAPI: ( 5690): App is not loaded in QSEE
-> E/QSEECOMAPI: ( 5690): Error::Cannot open the file /firmware/image/widevine.mdt
-> E/QSEECOMAPI: ( 5690): Error::Loading image failed with ret = -1
-> E/DrmWidevineDash( 5690): Error: Service_Initialize: Loading widevine DASH app failed, ret = -1
-> E/DrmWidevineDash( 5690): service_initialized returned failure
-> D/DrmWidevineDash( 5690): OEMCrypto_Initialize exit returns 1
-> W/WVCdm   ( 5690): Could not initialize L1. Falling Back to L3.
-> I/WVCdm   ( 5690): CdmEngine::OpenSession
-> W/WVCdm   ( 5690): DeviceFiles::RetrieveFile: /data/mediadrm/IDM1013/L3/cert.bin does not exist
-> E/WVCdm   ( 5690): CdmEngine::OpenSession: bad session init: 7
-> I/MediaDrm( 5653): Drm event (1,0)
+`D/CM11-WVCdm( 5690): Instantiating CDM.`
+`I/WVCdm   ( 5690): Level3 Library Nov 20 2013 18:09:31`
+`D/DrmWidevineDash( 5690): calling OEMCrypto_Initialize, g_qsee_apps_version = 7`
+`D/QSEECOMAPI: ( 5690): QSEECom_get_handle sb_length = 0x19000`
+`D/QSEECOMAPI: ( 5690): App is not loaded in QSEE`
+`E/QSEECOMAPI: ( 5690): Error::Cannot open the file /vendor/firmware/widevine.mdt`
+`E/QSEECOMAPI: ( 5690): Error::Loading image failed with ret = -1`
+`D/QSEECOMAPI: ( 5690): QSEECom_get_handle sb_length = 0x19000`
+`D/QSEECOMAPI: ( 5690): App is not loaded in QSEE`
+`E/QSEECOMAPI: ( 5690): Error::Cannot open the file /system/etc/firmware/widevine.mdt`
+`E/QSEECOMAPI: ( 5690): Error::Loading image failed with ret = -1`
+`D/QSEECOMAPI: ( 5690): QSEECom_get_handle sb_length = 0x19000`
+`D/QSEECOMAPI: ( 5690): App is not loaded in QSEE`
+`E/QSEECOMAPI: ( 5690): Error::Cannot open the file /firmware/image/widevine.mdt`
+`E/QSEECOMAPI: ( 5690): Error::Loading image failed with ret = -1`
+`E/DrmWidevineDash( 5690): Error: Service_Initialize: Loading widevine DASH app failed, ret = -1`
+`E/DrmWidevineDash( 5690): service_initialized returned failure`
+`D/DrmWidevineDash( 5690): OEMCrypto_Initialize exit returns 1`
+`W/WVCdm   ( 5690): Could not initialize L1. Falling Back to L3.`
+`I/WVCdm   ( 5690): CdmEngine::OpenSession`
+`W/WVCdm   ( 5690): DeviceFiles::RetrieveFile: /data/mediadrm/IDM1013/L3/cert.bin does not exist`
+`E/WVCdm   ( 5690): CdmEngine::OpenSession: bad session init: 7`
+`I/MediaDrm( 5653): Drm event (1,0)`
 
 ISSUE:
 - qcom/omx media: some hw codecs are not working, maybe we should just disable them in media_codecs.xml if we don't have the time to fix ?
