@@ -32,7 +32,8 @@ ISSUE :
 > E/WVCdm   ( 5690): CdmEngine::OpenSession: bad session init: 7
 > I/MediaDrm( 5653): Drm event (1,0)
 
-
+ISSUE:
+- qcom/omx media: some hw codecs are not working, maybe we should just disable them in media_codecs.xml if we don't have the time to fix ?
 
 CM-11.0
 ========
