@@ -6,7 +6,7 @@ ISSUE :
 - audio.primary.msm8974.so: we are using "audio.primary.msm8974.so" blob to get audio output in speakers. This need the "libtinyalsa.so" blob as a dependency, but break "audio.usb.default.so". The problem (no output on speakers) is located in "audio.primary.msm8974.so", i suspect the path name to be changed to "speaker-liquid" to "speaker" in "audio.primary.msm8974.so" blob, but didn't had the time to go further.
 
 ISSUE :
-- qseecom: problem loading "widevine.mdt", this break drm protected content (netflix..)
+qseecom: problem loading "widevine.mdt", this break drm protected content (netflix..)
 
 		D/CM11-WVCdm( 5690): Instantiating CDM.
 		I/WVCdm   ( 5690): Level3 Library Nov 20 2013 18:09:31
