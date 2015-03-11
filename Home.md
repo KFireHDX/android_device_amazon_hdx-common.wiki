@@ -8,6 +8,7 @@ ISSUE :
 ISSUE :
 - qseecom: problem loading "widevine.mdt", this break drm protected content (netflix..)
 
+
     D/CM11-WVCdm( 5690): Instantiating CDM.
     I/WVCdm   ( 5690): Level3 Library Nov 20 2013 18:09:31
     D/DrmWidevineDash( 5690): calling OEMCrypto_Initialize, g_qsee_apps_version = 7
@@ -31,7 +32,8 @@ ISSUE :
     W/WVCdm   ( 5690): DeviceFiles::RetrieveFile: /data/mediadrm/IDM1013/L3/cert.bin does not exist
     E/WVCdm   ( 5690): CdmEngine::OpenSession: bad session init: 7
     I/MediaDrm( 5653): Drm event (1,0)`
-    
+
+
 ISSUE:
 - qcom/omx media: some hw codecs are not working, maybe we should just disable them in media_codecs.xml if we don't have the time to fix ?
 
