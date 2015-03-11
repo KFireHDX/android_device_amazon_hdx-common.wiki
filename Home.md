@@ -1,5 +1,17 @@
 Welcome to the android_device_amazon_hdx-common wiki!
 
+Build notes:
+============
+
+- remember do start
+     overlay-patchs/apply.sh
+
+- Build system seems to have issue with CFLAGS -I . that cames before -I $override
+  Until real fix, to allow it to consider device_perms.h override:
+
+      mv  system/system/core/init/device_perms.h system/system/core/init/device_perms.h.disable
+
+
 CM-12.0
 ========
 ISSUE :
