@@ -41,3 +41,9 @@ ril/qmi library should be at the same level of bootloader
 
     D/CM11-RIL_VDR(  278): ril_vendor.c:217:ril_on_unsolicited_response: RIL Unsolicited Rsp:req=1002,size=0x0
     D/CM11-RIL_VDR(  278): ril_vendor.c:217:ril_on_unsolicited_response: RIL Unsolicited Rsp:req=1019,size=0x0
+
+ISSUE: Bluetooth not working
+
+Since it seems that on cm-12 it works, let try to comment out in external/bluetooth/bluedroid/include/bt_target.h
+
+    //#define BTC_INCLUDED                TRUE
