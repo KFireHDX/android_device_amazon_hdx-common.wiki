@@ -15,7 +15,11 @@ TODO:
 - apollo: fix back camera focus
 - apollo/thor: fix bluetooth
 
+- apollo/thor lte: try to use 3.1.x ril library to try getting voice capability
+
 - fix non working application (amazon kindle...)
+
+- otg irq?
 
 CM-12.0
 ========
