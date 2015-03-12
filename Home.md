@@ -11,6 +11,11 @@ Build notes:
 
       mv  system/system/core/init/device_perms.h system/system/core/init/device_perms.h.disable
 
+TODO:
+- apollo: fix back camera focus
+- apollo/thor: fix bluetooth
+
+- fix non working application (amazon kindle...)
 
 CM-12.0
 ========
