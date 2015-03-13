@@ -23,6 +23,9 @@ TODO:
 
 - apollo/thor: cm12 convert device_prop.h to selinux (look at check_perms function in system/core/init/property_service.c)
 
+- apollo/thor: alter PRODUCT_MODEL := Kindle Fire HDX and PRODUCT_MANUFACTURER := amazon to make Kindle App start sync
+
+
 - otg irq?
 
 CM-12.0
