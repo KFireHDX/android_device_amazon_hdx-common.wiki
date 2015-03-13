@@ -21,6 +21,8 @@ TODO:
 
 - fix non working application (amazon kindle...)
 
+- apollo/thor: cm12 convert device_prop.h to selinux (look at check_perms function in system/core/init/property_service.c)
+
 - otg irq?
 
 CM-12.0
