@@ -14,17 +14,15 @@ Build notes:
 TODO:
 ====
 
-- apollo: fix back camera focus
-- apollo/thor: fix bluetooth
+- apollo: fix back camera focus [DONE]
+- apollo/thor: fix bluetooth [DONE]
+- apollo/thor: alter PRODUCT_MODEL := Kindle Fire HDX and PRODUCT_MANUFACTURER := amazon to make Kindle App start sync [DONE]
+- apollo/thor: amazon dolby
 
 - apollo/thor lte: try to use 3.1.x ril library to try getting voice capability
 
-- fix non working application (amazon kindle...)
-
 - apollo/thor: cm12 convert device_prop.h to selinux (look at check_perms function in system/core/init/property_service.c)
-
-- apollo/thor: alter PRODUCT_MODEL := Kindle Fire HDX and PRODUCT_MANUFACTURER := amazon to make Kindle App start sync
-
+- usb tether
 
 - otg irq?
 
